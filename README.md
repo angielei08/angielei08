@@ -1,3 +1,31 @@
+[English](#hi-im-angélica-leiva-) | [Español](#hola-soy-angélica-leiva-)
+
+---
+
+### Hi, I'm Angélica Leiva 👋
+**AI & Data Strategist | 0-to-1 Product Builder | Founder at Insight The Box**
+
+I'm not a full-time software engineer—I'm a business and data strategist with 20+ years of experience across LATAM who builds with technology. I use AI, Vibe Coding, and code to prototype fast, automate workflows, and turn messy business problems into structured, working solutions.
+
+I believe in designing solid foundations from day one (I hate rework) and using AI to amplify human judgment—never to replace it.
+
+#### What I'm building right now
+- **Insight The Box:** Architecting custom AI agents, reusable skills, and automated workflows (mostly in the Google ecosystem) for B2B clients and C-level teams.
+- **0-to-1 Prototypes:** Rapidly testing ideas, commercial tools, and data-driven products before scaling them.
+- **Note on my repos:** Most of my work lives in private client repositories and enterprise environments under NDA, which is why my public commit graph is quiet.
+
+#### Background & Toolkit
+- **Experience:** 20+ years leading Business Intelligence, Data Governance, CRM implementations (Salesforce), and Commercial Analytics at **Panamá Pacífico**, **SABMiller**, and **LG Electronics**.
+- **AI & Prototyping:** Custom AI Agents & Skills, Google Apps Script, Vibe Coding, Prompt Engineering, Python, SQL.
+- **BI & Commercial Platforms:** Power BI (Advanced), Salesforce, Tableau, Looker Studio, SAP, Qlik.
+
+#### Let's connect
+- 💼 [LinkedIn](https://www.linkedin.com/in/angelica-leiva)
+- 📧 angie@insighttb.com
+- 📍 Panama City (Remote / Open to international collaboration)
+
+---
+
 ### Hola, soy Angélica Leiva 👋
 **Estratega de Datos e IA | Constructora de Productos 0-a-1 | Fundadora de Insight The Box**
 
